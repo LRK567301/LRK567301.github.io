@@ -13,6 +13,21 @@
     
     
     <item>
+      <title>Asus 공유기 2.4Ghz IoT 설정</title>
+      <link>https://LRK567301.github.io/asus-%EA%B3%B5%EC%9C%A0%EA%B8%B0-2.4ghz-iot-%EC%84%A4%EC%A0%95/</link>
+      <pubDate>Tue, 08 Dec 2026 22:48:00 +0900</pubDate>
+      
+      <guid>https://LRK567301.github.io/asus-%EA%B3%B5%EC%9C%A0%EA%B8%B0-2.4ghz-iot-%EC%84%A4%EC%A0%95/</guid>
+      <description>&lt;p&gt;공유기가 죽을 때가 됐는지 뜬금없이 무선이 가버려서 공장초기화로 살려내고 다시 한동안 잘 썼는데 며칠전 펌업하고 매터 전구 연결이 하나만 자꾸 끊어진다. 다른 매터들은 멀쩡해서 리셋만 몇번을 하다 스마트싱스를 보니 냉장고도 오프라인이네?&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;Wireless Mode N Only
+Channel bandwidth 20hz
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;그제서야 깜빡한 설정이 떠올랐다. 2.4Ghz는 IoT 전용. 레거시로 돌아가야 한다.&lt;/p&gt;
+</description>
+    </item>
+    
+    
+    
+    <item>
       <title>archon M3 600 TKL 50K 탈론</title>
       <link>https://LRK567301.github.io/archon-m3-600-tkl-50k-%ED%83%88%EB%A1%A0/</link>
       <pubDate>Mon, 30 Nov 2026 22:22:00 +0900</pubDate>
