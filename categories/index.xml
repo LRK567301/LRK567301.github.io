@@ -6,9 +6,25 @@
     <description>Recent content in Categories on 즐기기 위한 삶</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:09:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:52:00 +0900</lastBuildDate>
     
 	<atom:link href="https://LRK567301.github.io/categories/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    
+    <item>
+      <title>[Vibepollo] 403 퍼미션 오류</title>
+      <link>https://LRK567301.github.io/vibepollo-403-%ED%8D%BC%EB%AF%B8%EC%85%98-%EC%98%A4%EB%A5%98/</link>
+      <pubDate>Sat, 19 Dec 2026 15:52:00 +0900</pubDate>
+      
+      <guid>https://LRK567301.github.io/vibepollo-403-%ED%8D%BC%EB%AF%B8%EC%85%98-%EC%98%A4%EB%A5%98/</guid>
+      <description>&lt;p&gt;스팀링크가 원격 데스크탑을 마우스 키보드로 사용하는 것까지는 좋았는데 스팀 밖의 게임들이 문제더라. 이환이야 스팀에서 다시 받으면 된다지만 실팰은? 엔드필드가 내부 실행파일로 바로 켜지던게 생각나서 외부 게임 등록으로 런처도 등록해보고 폴더 안의 exe도 등록해봤지만 런처는 켜져도 스팀인풋으로 인식은 안돼.&lt;/p&gt;
+&lt;p&gt;어쩔 수 없이 Vibepollo. 아폴로는 멈췄으니 호스트는 바이브폴로, 클라이언트는 문라이트. 모니터 처리도 차원이 다르고 기기 페어링할때 이름부터 정하는 것도 편해서 역시 문라이트구나 했는데 왜 다시 접속하려니 안돼?&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.reddit.com/r/MoonlightStreaming/comments/1ghjus1/permission_denied_error_code_403/&#34;&gt;https://www.reddit.com/r/MoonlightStreaming/comments/1ghjus1/permission_denied_error_code_403/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;에러 그대로 권한 문제. 페어링된 클라이언트 설정을 열어보니 하나는 권한 다 들어가있는데 403 뜨는건 권한이 다 빠져 있더라. 전부 체크하자마자 정상 연결.&lt;/p&gt;
+&lt;p&gt;여전히 윈도우 to 윈도우가 아닌 안드로이드 to 윈도우 사용성은 빡치지만 Joytokey가 엑박 홈버튼을 버튼13으로 인식(관리자 권한으로 실행)해서 ShareX 캡처 단축키로 활용할 수도 있고 그게 문라이트에서도 먹히니 결국 구관이 명관이다.&lt;/p&gt;
+</description>
+    </item>
     
     
     
